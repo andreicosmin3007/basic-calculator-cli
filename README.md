@@ -1,15 +1,15 @@
-# C++ CLI Calculator
+# C++ CLI-Taschenrechner
 
-A modular command-line calculator written in C++ supporting basic arithmetic operations.
+Ein modular aufgebauter Kommandozeilen-Taschenrechner in C++ für die vier Grundrechenarten.
 
-## Features
+## Funktionen
 
-- **Operations:** Addition (`+`), Subtraction (`-`), Multiplication (`*`), and Division (`/`)
-- **Modular structure:** Separate functions for each arithmetic operation and user input
-- **Interactive menu:** Loop-based CLI menu with zero-division handling
+- **Rechenarten:** Addition (`+`), Subtraktion (`-`), Multiplikation (`*`) und Division (`/`)
+- **Modularer Aufbau:** Eigene Funktionen für jede Rechenoperation sowie die Benutzereingabe
+- **Interaktives Menü:** Schleifenbasiertes CLI-Menü inklusive Abfangen einer Division durch Null
 
-## Build & Run
+## Kompilieren & Ausführen
 
 ```bash
-clang++ main.cpp -o calculator
-./calculator
+clang++ main.cpp -o taschenrechner
+./taschenrechner
